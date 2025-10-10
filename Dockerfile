@@ -20,6 +20,7 @@ RUN apt-get update && apt-get install -y software-properties-common \
     libxext6 \
     libxrender-dev \
     libgomp1 \
+    wget \
     && rm -rf /var/lib/apt/lists/*
 
 # Create virtual environment
